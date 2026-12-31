@@ -1,0 +1,31 @@
+# Core
+numpy
+pandas
+scipy
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Machine learning
+scikit-learn
+imbalanced-learn
+xgboost
+lightgbm
+
+# Notebooks
+jupyter
+ipykernel
+
+# Utilities
+joblib
+tqdm
+python-dotenv
+
+# Apps and APIs
+streamlit
+fastapi
+uvicorn
+
+-e.
